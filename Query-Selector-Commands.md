@@ -2,6 +2,8 @@
 
 The query selector takes 2 parameters, the second is optional. The second parameter takes an object.
 
+`x([], {})`
+
 ## Contains
 
 The contains command checks to see if the main selector contains a particular node.
