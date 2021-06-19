@@ -21,3 +21,49 @@ The value of contains can be an array, object, number or string
 
 **Returns - _Boolean_**
 
+***
+
+## Node
+
+The node command overrides the query selector, it can return either an array (if multiple nodes are selected) or the node itself.
+
+`x([], {node : ".elem")` output: `<div class="elem"></div>`
+
+`x([], {node : ".elem {all}")` output: _array_
+
+***
+
+## Value
+
+If an input is selected the value command will set the value of the input, it can work with multiple inputs.
+
+`x(".input", {value: "New Value"})`
+
+**Returns _void_**
+
+## Replace
+
+The replace command replaces the selected element or elements with the type of element passed into the selector.
+
+_before_
+
+`<div class="elem"></div>`
+
+`x(".elem", {replace : "textarea");`
+
+_after_
+
+`<textarea class="elem"></textarea>`
+
+
+
+
+
+
+
+
+
+
+
+
+
