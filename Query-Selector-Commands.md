@@ -45,15 +45,11 @@ If an input is selected the value command will set the value of the input, it ca
 
 The replace command replaces the selected element or elements with the type of element passed into the selector.
 
-_before_
-
-`<div class="elem"></div>`
+_before_ `<div class="elem"></div>`
 
 `x(".elem", {replace : "textarea");`
 
-_after_
-
-`<textarea class="elem"></textarea>`
+_after_ `<textarea class="elem"></textarea>`
 
 
 
