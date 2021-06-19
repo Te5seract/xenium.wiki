@@ -54,5 +54,49 @@ The head flag will return the document head
 **Returns - _array_**
 This will return the document's head element
 
+## The Flags
+
+The flags also work in conjunction with the query selector, eg:
+
+`x(".elem {all}")`
+
+The above will return an array of all elements with the class "elem"
+
+### Methods
+**All**
+`{all}` or `{*}`: fetch all elements
+
+**Even**
+`{even}` or `{evn}` : fetch all elements that are an even index in relation to the document or selected element
+
+**Odd**
+`{odd}` : fetch all elements that are an odd index in relation to the document or the selected element
+
+**Direct**
+`{1}` : fetch the first element in relation to the document or the selected element
+
+**Last**
+`{last}` : fetch the last element of its kind in relation to the document or selected element
+
+**Range**
+`{1 > 3}` : fetch all elements whose index (relative to the document or selected element) is the first through to the third
+
+**Group**
+`{1, 3, 5}` : fetch all elements whose index (relative to the document or selected element) is the first, third and fifth.
+
+**Random**
+The random flag includes a little logic to select a single random element:
+`{rand = single}` or `{random = single}`
+
+Select multiple random elements
+`{rand = all}` or `{random = all}`
+
+
+
+
+
+
+
+
 
 
