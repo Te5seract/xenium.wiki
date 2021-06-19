@@ -10,6 +10,8 @@ Anything can go into the query selector. However if passing a string do so betwe
 
 `x(["Hi!"])`
 
+This will return "Xenium["Hi!"]"
+
 ## Selecting
 
 `x(".elem")`
