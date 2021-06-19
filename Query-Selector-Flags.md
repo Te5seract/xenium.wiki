@@ -4,7 +4,9 @@ The Xenium library makes use of what I call _query flags_ these are used to give
 
 flags are written in the query selector between curly brackets, like so: "{all}"
 
-Flags are also case insensitive
+Flags are also case insensitive and can also be used in selector groups!
+
+`x(".elem1 {all}, .elem2 {2}, .elem3 {odd}")`
 
 ***
 
