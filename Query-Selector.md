@@ -16,5 +16,8 @@ Console logging this will output `> Xenium ["Hi!"]`
 
 `x(".elem")`
 
-**Return**
+This will return an array with just one element within it, classes and ids do not require the "." or "#" to select the element - though it's probably best that css selectors are used for more precision. 
 
+`x("elem")`
+
+This will return an array with one element if it has the id or class of "elem".
