@@ -261,3 +261,45 @@ If the selected element is found to be a child of the element passed into this m
 **returns - boolean or void**
 
 ***
+## parentOf(value, callback)
+
+The parentOf method checks if the selected element is a parent of the element passed into the parentOf method.
+
+_**value**_
+
+Query selector value of the child element, eg:
+
+`x(".parent-element").parentOf(".child-element");`
+
+_**callback (optional)**_
+
+If the selected element is found to be a parent of the element passed into this method this callback will fire.
+
+**returns - boolean or void**
+
+***
+## moveContent(moveTo, method, deleteOnMove)
+
+The moveContent method moves the contents of one element to another.
+
+_**moveTo (string or object)**_
+
+The element to move the content to
+
+_**method (string)**_
+
+"all" or "*" moves all of the content of the selected element
+
+To move specific elements their type can be specified with their class, id, tag or attribute, eg:
+
+`x(".elem").moveTo(".elem2", ".child, img, video");`
+
+Query flags can also be used in this method: 
+
+`x(".elem").moveTo(".elem2 {all}", ".child {all}, img {2}, video");`
+
+_**deleteOnMove (boolean) (optional)**_
+
+This is false by default, if set to true it will remove all of selected content from the original element.
+
+**returns - void**
