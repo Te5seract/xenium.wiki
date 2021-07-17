@@ -1,5 +1,6 @@
-DOM Methods
+### DOM Methods
 [attr(action, value)](https://github.com/Te5seract/xenium/wiki/DOM-Methods#attraction-value)
+***
 [classList(action, value)](https://github.com/Te5seract/xenium/wiki/DOM-Methods#classlistaction-value)
 [css(css, append)](https://github.com/Te5seract/xenium/wiki/DOM-Methods#csscss-append)
 [cssValue(property, value)](https://github.com/Te5seract/xenium/wiki/DOM-Methods#cssvalueproperty-value)
