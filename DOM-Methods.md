@@ -71,3 +71,193 @@ _**append (optional)**_
 By default this parameter is set to false. If true, pre-existing css on the selected element will not be overwritten.
 
 **returns - void**
+
+***
+## cssValue(property, value)
+
+The cssValue method gets or checks the value of a css rule applied to the element. The css value must be from an inline css rule applied to the element.
+
+_**property**_
+
+The property to get the value of, eg:
+
+`x(".elem").cssValue("background-color");` returns the background colour
+
+_**value (optional)**_
+
+A css value to test for, eg:
+
+`x(".elem").cssValue("background-color", "coral")` returns a boolean
+
+**returns - string or boolean**
+
+***
+## write(method, value, append)
+
+The write method writes html or text to the selected element.
+
+_**method**_
+
+The application method defines the type of value to apply, HTML or Text.
+
+"html" or "innerHTML" are both valid methods to write HTML
+
+"outer" or "outerHTML" are both valid methods to write outer HTML
+
+"text" or "txt" are both valid methods to write text content
+
+_**value**_
+
+The value is a string that corresponds to the method, it can really be anything as long as it's a string.
+
+_**append (optional)**_
+
+By default this parameter is false. If true any pre-existing content inside the selected element won't be overwritten by the value passed into the write method.
+
+**returns - void**
+
+***
+## make(node, amount, attr, append)
+
+The make method makes an element or multiple. This method can append newly created elements to the selected element. If more than one element is selected a newly made element will be made for each of the selected elements.
+
+`x(".elem1, .elem2").make("div");` 2 divs have been made
+
+_**node (string)**_
+
+The type of element to make, "div" will create a <div> element.
+
+_**amount (integer) (optional)**_
+
+How many elements to make, by default it will only create 1 element.
+
+_**attr (string) (optional)**_
+
+Attributes to apply to the element, this parameter works exactly the same way as the attr() method documented on this page.
+
+_**append (boolean) (optional)**_
+
+By default this is set to false, if true the newly made element will be appended to the selected element. 
+
+**returns - void or array**
+
+***
+## append(...nodes)
+
+The append method will append one or more elements to the selected element.
+
+_**...nodes**_
+
+This parameter expects each individual element separated by a comma, eg:
+
+`x(".elem").append(elemOne, elemTwo);`
+
+**returns - void**
+
+***
+## prepend(node, before)
+
+The prepend method inserts an element before another element. For this to work correctly, the container element must be selected inside the query selector.
+
+`x(".container").prepend(newElement, beforeElement);`
+
+_**node**_
+
+The node to insert
+
+_**before**_
+
+The node to insert before
+
+**returns - void**
+
+***
+## next(amount, ...exclude)
+
+The next method selects the next sibling relative to the selected element.
+
+_**amount (integer) (optional)**_
+
+By default this will be 1
+
+How many elements to skip ahead to
+
+_**exclude (string) (optional)**_
+
+Elements to exclude from the sibling list. These elements will be ignored.
+
+**returns - void**
+
+***
+## prev(amount, ...exclude)
+
+The prev method selects the previous sibling relative to the selected element.
+
+_**amount (integer) (optional)**_
+
+By default this will be 1
+
+How many elements to skip back to
+
+_**exclude (string) (optional)**_
+
+Elements to exclude from the sibling list. These elements will be ignored.
+
+**returns - void**
+
+***
+## children(allChildren)
+
+The children method gets the child elements relative to the selected element.
+
+_**allChildren (boolean) (optional)**_
+
+By default this is false. If it is true it will select all child elements within the main selected node rather than just surface level child elements.
+
+**return - array**
+
+***
+## parents()
+
+The parents method gets all parent elements relative to the selected element.
+
+**returns - array**
+
+***
+## nodeIndex()
+
+The nodeIndex method gets the index of the selected element
+
+**returns - array or integer**
+
+***
+## contains(value)
+
+The contains method checks if the selected element contains a specified element
+
+_**value (string)**_
+
+The selector for the element to check for, eg:
+
+`x(".elem").contains(".child-elem");`
+
+**returns - boolean**
+
+***
+## childOf(value, callback)
+
+The childOf method checks if the selected element is a child of the element passed into the childOf method.
+
+_**value**_
+
+Query selector value of the parent element, eg:
+
+`x(".child-element").childOf(".parent-element");`
+
+_**callback (optional)**_
+
+If the selected element is found to be a child of the element passed into this method this callback will fire.
+
+**returns - boolean or void**
+
+***
