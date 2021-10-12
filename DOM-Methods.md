@@ -288,10 +288,6 @@ The nodeIndex method gets the index of the selected element
 
 The contains method checks if the selected element contains a specified element.
 
-```javascript 
-x(".elem").contains("p");
-```
-
 _**value (string)**_
 
 The selector for the element to check for, eg:
@@ -305,12 +301,6 @@ The selector for the element to check for, eg:
 ## childOf(value, callback)
 
 The childOf method checks if the selected element is a child of the element passed into the childOf method.
-
-```javascript 
-x(".elem").childOf("body", () => {
-    // do stuff
-});
-```
 
 _**value**_
 
@@ -330,12 +320,6 @@ If the selected element is found to be a child of the element passed into this m
 ## parentOf(value, callback)
 
 The parentOf method checks if the selected element is a parent of the element passed into the parentOf method.
-
-```javascript 
-x(".elem").parentOf("p", () => {
-    // do stuff
-});
-```
 
 _**value**_
 
