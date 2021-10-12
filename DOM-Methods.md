@@ -74,7 +74,11 @@ checks if "new-class" exists on the selected elements class list
 
 ## css(css, append)
 
-The css method applies css directly to the selected element. 
+The css method applies inline css rules. 
+
+```javascript
+x(".elem").css("background-color: red; color: #fff;");
+```
 
 _**css**_
 
@@ -126,6 +130,10 @@ The application method defines the type of value to apply, HTML or Text.
 
 "text" or "txt" are both valid methods to write text content
 
+```javascript 
+x(".elem").write("html", "<span>Hi!</span>");
+```
+
 _**value**_
 
 The value is a string that corresponds to the method, it can really be anything as long as it's a string.
@@ -137,6 +145,7 @@ By default this parameter is false. If true any pre-existing content inside the 
 **returns - void**
 
 ***
+
 ## make(node, amount, attr, append)
 
 The make method makes an element or multiple. This method can append newly created elements to the selected element. If more than one element is selected a newly made element will be made for each of the selected elements.
@@ -199,9 +208,14 @@ The node to insert before
 **returns - void**
 
 ***
+
 ## next(amount, ...exclude)
 
 The next method selects the next sibling relative to the selected element.
+
+```javascript 
+x(".elem").next(1);
+```
 
 _**amount (integer) (optional)**_
 
@@ -220,6 +234,10 @@ Elements to exclude from the sibling list. These elements will be ignored.
 
 The prev method selects the previous sibling relative to the selected element.
 
+```javascript 
+x(".elem").prev(1);
+```
+
 _**amount (integer) (optional)**_
 
 By default this will be 1
@@ -237,6 +255,10 @@ Elements to exclude from the sibling list. These elements will be ignored.
 
 The children method gets the child elements relative to the selected element.
 
+```javascript 
+x(".elem").children();
+```
+
 _**allChildren (boolean) (optional)**_
 
 By default this is false. If it is true it will select all child elements within the main selected node rather than just surface level child elements.
@@ -247,6 +269,10 @@ By default this is false. If it is true it will select all child elements within
 ## parents()
 
 The parents method gets all parent elements relative to the selected element.
+
+```javascript 
+x(".elem").parents();
+```
 
 **returns - array**
 
@@ -260,7 +286,11 @@ The nodeIndex method gets the index of the selected element
 ***
 ## contains(value)
 
-The contains method checks if the selected element contains a specified element
+The contains method checks if the selected element contains a specified element.
+
+```javascript 
+x(".elem").contains("p");
+```
 
 _**value (string)**_
 
@@ -275,6 +305,12 @@ The selector for the element to check for, eg:
 ## childOf(value, callback)
 
 The childOf method checks if the selected element is a child of the element passed into the childOf method.
+
+```javascript 
+x(".elem").childOf("body", () => {
+    // do stuff
+});
+```
 
 _**value**_
 
@@ -294,6 +330,12 @@ If the selected element is found to be a child of the element passed into this m
 ## parentOf(value, callback)
 
 The parentOf method checks if the selected element is a parent of the element passed into the parentOf method.
+
+```javascript 
+x(".elem").parentOf("p", () => {
+    // do stuff
+});
+```
 
 _**value**_
 
