@@ -16,7 +16,9 @@ _**value**_
 
 The value is only used when setting an attribute, multiple attributes can be set within the one method, eg:
 
-`x(".elem").attr("set", "id=elem, title=Title")`
+```javascript
+x(".elem").attr("set", "id=elem, title=Title");
+```
 
 Each attribute and its value must be separated by an "=".
 
@@ -46,13 +48,25 @@ _**value**_
 
 The value parameter is required
 
-`x(".elem").classList("+", "new-class");` adds a class
+```javascript
+x(".elem").classList("+", "new-class");
+``` 
+adds a class
 
-`x(".elem").classList("-", "new-class");` removes a class
+```javascript
+x(".elem").classList("-", "new-class");
+```
+removes a class
 
-`x(".elem").classList("swap", "new-class >> old-class");` to swap a class (the replacement class appears before the ">>")
+```javascript
+x(".elem").classList("swap", "new-class >> old-class");
+```
+to swap a class (the replacement class appears before the ">>")
 
-`x(".elem").classList("has", "new-class");` checks if "new-class" exists on the selected elements class list
+```javascript
+x(".elem").classList("has", "new-class");
+``` 
+checks if "new-class" exists on the selected elements class list
 
 **returns - any**
 
@@ -81,13 +95,19 @@ _**property**_
 
 The property to get the value of, eg:
 
-`x(".elem").cssValue("background-color");` returns the background colour
+```javascript
+x(".elem").cssValue("background-color");
+```
+returns the background colour
 
 _**value (optional)**_
 
 A css value to test for, eg:
 
-`x(".elem").cssValue("background-color", "coral")` returns a boolean
+```javascript
+x(".elem").cssValue("background-color", "coral")
+```
+returns a boolean
 
 **returns - string or boolean**
 
@@ -121,7 +141,10 @@ By default this parameter is false. If true any pre-existing content inside the 
 
 The make method makes an element or multiple. This method can append newly created elements to the selected element. If more than one element is selected a newly made element will be made for each of the selected elements.
 
-`x(".elem1, .elem2").make("div");` 2 divs have been made
+```javascript
+x(".elem1, .elem2").make("div");
+```
+2 divs have been made
 
 _**node (string)**_
 
@@ -150,7 +173,9 @@ _**...nodes**_
 
 This parameter expects each individual element separated by a comma, eg:
 
-`x(".elem").append(elemOne, elemTwo);`
+```javascript
+x(".elem").append(elemOne, elemTwo);
+```
 
 **returns - void**
 
@@ -159,7 +184,9 @@ This parameter expects each individual element separated by a comma, eg:
 
 The prepend method inserts an element before another element. For this to work correctly, the container element must be selected inside the query selector.
 
-`x(".container").prepend(newElement, beforeElement);`
+```javascript
+x(".container").prepend(newElement, beforeElement);
+```
 
 _**node**_
 
@@ -239,7 +266,8 @@ _**value (string)**_
 
 The selector for the element to check for, eg:
 
-`x(".elem").contains(".child-elem");`
+```javascript x(".elem").contains(".child-elem");
+```
 
 **returns - boolean**
 
@@ -252,7 +280,9 @@ _**value**_
 
 Query selector value of the parent element, eg:
 
-`x(".child-element").childOf(".parent-element");`
+```javascript
+x(".child-element").childOf(".parent-element");
+```
 
 _**callback (optional)**_
 
@@ -269,7 +299,9 @@ _**value**_
 
 Query selector value of the child element, eg:
 
-`x(".parent-element").parentOf(".child-element");`
+```javascript
+x(".parent-element").parentOf(".child-element");
+```
 
 _**callback (optional)**_
 
@@ -296,7 +328,9 @@ To move specific elements their type can be specified with their class, id, tag 
 
 Query flags can also be used in this method: 
 
-`x(".elem").moveTo(".elem2 {all}", ".child {all}, img {2}, video");`
+```javascript
+x(".elem").moveTo(".elem2 {all}", ".child {all}, img {2}, video");
+```
 
 _**deleteOnMove (boolean) (optional)**_
 
