@@ -6,7 +6,9 @@ flags are written in the query selector between curly brackets, like so: "{all}"
 
 Flags are also case insensitive and can also be used in selector groups!
 
-`x(".elem1 {all}, .elem2 {2}, .elem3 {odd}")`
+```javascript
+x(".elem1 {all}, .elem2 {2}, .elem3 {odd}");
+```
 
 ***
 
@@ -15,7 +17,11 @@ Flags are also case insensitive and can also be used in selector groups!
 The document flag - although redundant for the main selector - will get the document.
 
 ### Methods
-`x("{#}")` `x("{dom}")` `x("{d}")`
+```javascript
+x("{#}");
+x("{dom}");
+x("{d}");
+```
 
 **Returns - _array_**
 
@@ -28,7 +34,10 @@ Each of these will return the document object.
 The body flag will return the body element
 
 ### Methods
-`x("{body}")` `x("{b}")`
+```javascript
+x("{body}"); 
+x("{b}");
+```
 
 **Returns - _array_**
 Each of these will return the body element
@@ -40,7 +49,9 @@ Each of these will return the body element
 The window flag returns the window object
 
 ### Methods
-`x("{w}")`
+```javascript
+x("{w}");
+```
 
 **Returns - _array_**
 This will return the window object
@@ -51,7 +62,10 @@ This will return the window object
 The head flag will return the document head
 
 ### Methods
-`x("{head}")` `x("{h}")`
+```javascript
+x("{head}"); 
+x("{h}");
+```
 
 **Returns - _array_**
 This will return the document's head element
@@ -60,7 +74,9 @@ This will return the document's head element
 
 The flags also work in conjunction with the query selector, eg:
 
-`x(".elem {all}")`
+```javascript
+x(".elem {all}");
+```
 
 The above will return an array of all elements with the class "elem"
 
