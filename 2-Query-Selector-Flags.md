@@ -19,7 +19,9 @@ The document flag - although redundant for the main selector - will get the docu
 ### Methods
 ```javascript
 x("{#}");
+
 x("{dom}");
+
 x("{d}");
 ```
 
@@ -36,6 +38,7 @@ The body flag will return the body element
 ### Methods
 ```javascript
 x("{body}"); 
+
 x("{b}");
 ```
 
@@ -64,6 +67,7 @@ The head flag will return the document head
 ### Methods
 ```javascript
 x("{head}"); 
+
 x("{h}");
 ```
 
