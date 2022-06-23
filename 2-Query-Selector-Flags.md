@@ -18,6 +18,8 @@ The document flag - although redundant for the main selector - will get the docu
 
 ### Methods
 ```javascript
+x();
+
 x("{#}");
 
 x("{dom}");
